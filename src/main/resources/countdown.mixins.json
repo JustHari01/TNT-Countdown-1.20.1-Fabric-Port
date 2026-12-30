@@ -1,0 +1,11 @@
+{
+  "required": true,
+  "package": "org.codeberg.chromatic.countdown.mixin",
+  "compatibilityLevel": "JAVA_17",
+  "client": [
+    "TntRendererMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "schemaVersion": 1,
+  "id": "countdown",
+  "version": "${version}",
+  "name": "TNT Countdown (Unofficial)",
+  "description": "Displays a countdown timer above primed TNT.",
+  "authors": [
+    "chromatic"
+  ],
+  "contact": {
+    "homepage": "https://modrinth.com/mod/tntcountdown",
+    "sources": "https://github.com/JustHari01/TNT-Countdown-1.20.1-Fabric-Port"
+  },
+  "contributors": [
+    "awruff",
+    "JustHari01"
+  ],
+  "license": "GPL-3.0-only",
+  "icon": "assets/countdown/logo.png",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "org.codeberg.chromatic.countdown.TntCountdownMod"
+    ]
+  },
+  "mixins": [
+    "countdown.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "fabric-api": "*",
+    "minecraft": "1.20.1",
+    "java": ">=17"
+  },
+  "conflicts": {
+    "ichor": "*",
+    "feather": "*"
+  }
+}
