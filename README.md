@@ -8,4 +8,3 @@ The timer appears above primed TNT within 64 blocks when the HUD is visible. The
 
 Build with Java 21 and Gradle 8.14.3 targeting Java 17. Run gradle -b check.gradle clean runClient to test formatting, configuration and mixin loading before a window opens. Run gradle clean build separately to build the release. Actual graphics, occlusion and key input have not been tested in game.
 
-This unofficial port was developed with AI assistance.
